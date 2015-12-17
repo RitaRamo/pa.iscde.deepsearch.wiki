@@ -3,7 +3,7 @@
 Tradução em português:
 # Descrição breve:
 
-No nosso componente, o utilizador pode fazer uma procura através do campo de pesquisa, pode fazer pesquisas dentro de pacotes,classes ou métodos e, pode ainda, fazer uma pesquisa avançada, pesquisando por pacotes, classes,métodos ou atributos.
+No nosso componente, o utilizador pode fazer uma procura através do campo de pesquisa, pode também fazer pesquisas dentro de pacotes,classes ou métodos e, pode ainda, fazer uma pesquisa avançada, pesquisando por pacotes, classes,métodos ou atributos.
 
 # Descrição detalhada:
 
