@@ -25,6 +25,8 @@ O método getParents permitem popular os parent_items da hierarquia da árvore
 
 O método getChildren permitem popular os children_items de dado pai na hierarquia da árvore
 
+https://scontent.flis2-1.fna.fbcdn.net/hphotos-xta1/v/t35.0-12/12400163_585083748312139_236576419_o.jpg?oh=2aed4e29193c20670af6f215f6b2dbbb&oe=567691B7
+
 ## Preview
 
 Nesta secção está associado o método:
