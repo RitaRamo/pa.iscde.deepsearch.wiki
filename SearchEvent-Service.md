@@ -23,4 +23,8 @@ Nesta secção estão associados os seguintes métodos e pertence à interface I
 - public void addListener(ISearchEventListener listener);
 - public void removeListener(ISearchEventListener listener);
 
-        ![](https://scontent-ams2-1.xx.fbcdn.net/hphotos-xft1/v/l/t34.0-12/10660533_10205538427124104_1813748267_n.jpg?oh=330f9da03ca448335378ce00dc165e34&oe=56770BEE)
+Exemplifica-se a seguir uma pesquisa em que toda a personalização excepto a informação que se pretende procurar é possível de ser extraída pelos métodos fornecidos
+
+![](https://scontent-ams2-1.xx.fbcdn.net/hphotos-xft1/v/l/t34.0-12/10660533_10205538427124104_1813748267_n.jpg?oh=330f9da03ca448335378ce00dc165e34&oe=56770BEE)
+
+# SearchEventListener
