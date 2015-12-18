@@ -2,7 +2,7 @@
 
 Este ponto de extensão pretende que cada extensão contribua para popular os resultados , bem como tem tem o intuito de ser definido o preview para cada resultado.
 
-[Img]
+![](https://scontent.flis2-1.fna.fbcdn.net/hphotos-xpa1/v/t35.0-12/939342_585084838312030_156316332_o.jpg?oh=4d44305b7cfff795b211e83e862a7ef1&oe=5675BF09)
 
 # Descrição detalhada:
 
