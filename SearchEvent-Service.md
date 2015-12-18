@@ -10,5 +10,18 @@ Este serviço envolve duas secções fundamentais:
 
 # SearchEvent
 
+Nesta secção estão associados os seguintes métodos e pertence à interface ISearchEvent:
+- public String[] getSearchInElements();
+- public String[] getSearchSpecificElements();
+- public boolean isAdvanced();
+- public boolean isSearchSpecificDisposed();
+- public String[] getSearchForElements();
+- public String[] getSearchForAtributes();
+- public isAtributesDisposed();
+- public Map<String, LinkedList<Item>> getResults();
+- public Collection<String> getResultParents();
+- public void addListener(ISearchEventListener listener);
+- public void removeListener(ISearchEventListener listener);
+
 
 
