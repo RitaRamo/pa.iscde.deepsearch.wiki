@@ -8,8 +8,8 @@ Este ponto de extensão pretende que cada extensão contribua para popular os re
 
 
 Este ponto de extensão envolve duas secções fundamentais:
-* output - envolve popular os resultados, os quais são representados por uma hierarquia (tree)
-* preview- corresponde ao que vai ser mostrado para cada objecto quando há double-clicking
+* [Output](../../wiki/OutputPreview-ExtensionPoint#output) - envolve popular os resultados, os quais são representados por uma hierarquia (tree)
+* Preview- corresponde ao que vai ser mostrado para cada objecto quando há double-clicking
 
 ## Output
 
