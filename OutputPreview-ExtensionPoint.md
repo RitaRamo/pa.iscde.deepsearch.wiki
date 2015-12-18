@@ -33,6 +33,8 @@ O método getChildren permitem popular os children_items de dado pai na hierarqu
 Nesta secção está associado o método:
 * public void doubleClick(Item e)
 
-O método doubleClick permite que seja definido o que deve ser mostrado quando se dá o double-clicking de um item.
+O método doubleClick permite que seja definido o que deve ser mostrado quando se dá o double-clicking de um item. (ex:abrir uma classe quando se carrega num item classe)
 
 Atenção: Importante ver a interface Item, visto que quando é selecionado (e não double-clicking) o item, há um preview da pesquisa com texto sublinhado (daí ser obrigatório definir o atributo text_Preview e text_Highlighted)
+
+![](https://scontent.flis2-1.fna.fbcdn.net/hphotos-xpa1/v/t35.0-12/939342_585084838312030_156316332_o.jpg?oh=4d44305b7cfff795b211e83e862a7ef1&oe=5675BF09)
