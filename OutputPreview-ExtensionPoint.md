@@ -1,6 +1,6 @@
 # Descrição breve:
 
-Este ponto de extensão pretende que cada extensão contribua para popular os resultados , bem como tem tem o intuito de ser definido o preview para cada resultado.
+Este ponto de extensão pretende que cada extensão contribua para popular os resultados , bem como tem o intuito de ser definido o preview para cada resultado.
 
 ![](https://scontent.flis2-1.fna.fbcdn.net/hphotos-xpa1/v/t35.0-12/939342_585084838312030_156316332_o.jpg?oh=4d44305b7cfff795b211e83e862a7ef1&oe=5675BF09)
 
@@ -9,7 +9,7 @@ Este ponto de extensão pretende que cada extensão contribua para popular os re
 
 Este ponto de extensão envolve duas secções fundamentais:
 * output - envolve popular os resultados, os quais são representados por uma hierarquia (tree)
-* preview- corresponde ao que vai ser mostrado para cada objecto quando selecionado e double-clicking
+* preview- corresponde ao que vai ser mostrado para cada objecto quando há double-clicking
 
 ## Output
 
