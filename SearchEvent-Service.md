@@ -18,10 +18,9 @@ Nesta secção estão associados os seguintes métodos e pertence à interface I
 - public String[] getSearchForElements();
 - public String[] getSearchForAtributes();
 - public isAtributesDisposed();
-- public Map<String, LinkedList<Item>> getResults();
-- public Collection<String> getResultParents();
+- public Map< String, LinkedList< Item > > getResults();
+- public Collection< String > getResultParents();
 - public void addListener(ISearchEventListener listener);
 - public void removeListener(ISearchEventListener listener);
 
-
-
+![](https://scontent-ams2-1.xx.fbcdn.net/hphotos-xft1/v/l/t34.0-12/10660533_10205538427124104_1813748267_n.jpg?oh=330f9da03ca448335378ce00dc165e34&oe=56770BEE)
