@@ -14,7 +14,7 @@ Este ponto de extensão envolve duas secções fundamentais:
 ## Output
 
 Nesta secção estão associados os métodos:
-* public void searchForScanner(String text_Search, String text_SearchInCombo, String specificText_ComboSearchIn, String text_AdvancedCombo, ArrayList<String> buttonsSelected_AdvancedCombo);
+* public void search(String text_Search, String text_SearchInCombo, String specificText_ComboSearchIn, String text_AdvancedCombo, ArrayList<String> buttonsSelected_AdvancedCombo);
 * public Collection<Item> getParents();
 * public Collection<Item> getChildren(String parent);
 
