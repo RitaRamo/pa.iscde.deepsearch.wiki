@@ -28,3 +28,17 @@ Exemplifica-se a seguir uma pesquisa em que toda a personalização excepto a in
 ![](https://scontent-ams2-1.xx.fbcdn.net/hphotos-xft1/v/l/t34.0-12/10660533_10205538427124104_1813748267_n.jpg?oh=330f9da03ca448335378ce00dc165e34&oe=56770BEE)
 
 # SearchEventListener
+
+Nesta secção estão associados os seguintes métodos e pertence à interface ISearchEvent:
+- public void widgetSelected(String searched, String searchIn_element, String specific_element, String searchFor_element, Collection<String> search_atribute);
+
+    `ISearchEvent event = TestActivator.getInstance().getSearch_event();
+		event.addListener(new ISearchEventListener() {
+
+			@Override
+			public void widgetSelected(String searched, String searchIn_element, String specific_element,
+					String searchFor_element, Collection<String> search_atributes) {
+                        }
+    }`
+
+Ainda falta xD
