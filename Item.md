@@ -1,9 +1,9 @@
 # Descrição breve:
-Esta interface serve para definir os items que vão aparecer na árvore de resultados.
+Esta interface serve para definir os atributos de cada item que vai aparecer na árvore de resultados.
 
 # Descrição detalhada:
 
-Esta interface serve para definir os items que vão aparecer no output, isto é, na árvore de resultados.
+Esta interface serve para definir os atributos de cada item que vai aparecer no output, isto é, na árvore de resultados.
 
 É deveras importante implementar esta interface para definir o nome do respectivo item, bem como o texto que deve de aparecer quando se seleciona o item (text_Preview) e a palavra/frase que aparece a sublinhado (text_Highlighted) nesse texto. 
 
