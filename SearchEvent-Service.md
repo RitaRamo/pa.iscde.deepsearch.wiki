@@ -32,13 +32,11 @@ Exemplifica-se a seguir uma pesquisa em que toda a personalização excepto a in
 Nesta secção estão associados os seguintes métodos e pertence à interface ISearchEvent:
 - public void widgetSelected(String searched, String searchIn_element, String specific_element, String searchFor_element, Collection<String> search_atribute);
 
-    `ISearchEvent event = TestActivator.getInstance().getSearch_event();
+    `
 		event.addListener(new ISearchEventListener() {
 
 			@Override
 			public void widgetSelected(String searched, String searchIn_element, String specific_element,
 					String searchFor_element, Collection<String> search_atributes) {
                         }
-    }`
-
-Ainda falta xD
+    ´
