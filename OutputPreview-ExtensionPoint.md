@@ -2,8 +2,7 @@
 
 Este ponto de extensão pretende que cada extensão contribua para popular os resultados , bem como tem o intuito de ser definido o preview para cada resultado.
 
-![](https://scontent-lhr3-1.xx.fbcdn.net/hphotos-xpf1/v/t34.0-12/12404495_10205551355527306_536089530_n.jpg?oh=df87c336c79ee0bbc1a885328b496990&oe=567A8A8E)
-
+![](https://scontent-lhr3-1.xx.fbcdn.net/hphotos-xap1/v/t35.0-12/12405238_586432184843962_1678168242_o.jpg?oh=63a5d036a432013e6fcbd67f2c333d6d&oe=56797C56)
 # Descrição detalhada:
 
 
