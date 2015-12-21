@@ -36,4 +36,4 @@ O método doubleClick permite que seja definido o que deve ser mostrado quando s
 
 Atenção: Importante ver a interface Item, visto que quando é selecionado (e não double-clicking) o item, há um preview da pesquisa com texto sublinhado (daí ser obrigatório definir o atributo text_Preview e text_Highlighted)
 
-![](https://scontent-lhr3-1.xx.fbcdn.net/hphotos-xpf1/v/t34.0-12/12404495_10205551355527306_536089530_n.jpg?oh=df87c336c79ee0bbc1a885328b496990&oe=567A8A8E)
+![](https://scontent-lhr3-1.xx.fbcdn.net/hphotos-xap1/v/t35.0-12/12405238_586432184843962_1678168242_o.jpg?oh=63a5d036a432013e6fcbd67f2c333d6d&oe=56797C56)
