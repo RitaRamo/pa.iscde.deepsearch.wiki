@@ -32,11 +32,8 @@ Exemplifica-se a seguir uma pesquisa em que toda a personalização excepto a in
 Nesta secção estão associados os seguintes métodos e pertence à interface ISearchEvent:
 - public void widgetSelected(String searched, String searchIn_element, String specific_element, String searchFor_element, Collection<String> search_atribute);
 
-    <
-		event.addListener(new ISearchEventListener() {
-
-			@Override
-			public void widgetSelected(String searched, String searchIn_element, String specific_element,
-					String searchFor_element, Collection<String> search_atributes) {
-                        }
-    >
+Devolve todos os parâmetros utilizados para fazer a procura:
+- String searched: Texto pelo qual se pretende procurar
+- String searchIn_element: Elemento da Combo SearchIn no qual se pretende procurar (eg. Dentro de uma Classe)
+- String searchFor_element: Elemento da Combo SearchFor que a restringe pelo que se quer procurar (eg. Procurar por Métodos)
+- ArrayList<String> search_atribute: Lista de Botões com restrições (essencialmente são modificadores) para procura
