@@ -14,7 +14,7 @@ De salientar que no ponto de extensão OutputPreview (ver wiki), quando o client
 ex: se no método SpecialData for definido o file do Item, quando se fizer double-click, pode-se abrir o file:
 
 ```java
-        @Override
+    @Override
 	public void doubleClick(Item e) {
 		
 		editor_search.openFile((File) e.getSpecialData());
