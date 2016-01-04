@@ -37,3 +37,26 @@ O método doubleClick permite que seja definido o que deve ser mostrado quando s
 Atenção: Importante ver a interface Item, visto que quando é selecionado (e não double-clicking) o item, há um preview da pesquisa com texto sublinhado (daí ser obrigatório definir o atributo text_Preview e text_Highlighted)
 
 ![](https://scontent-lhr3-1.xx.fbcdn.net/hphotos-xap1/v/t35.0-12/12405238_586432184843962_1678168242_o.jpg?oh=63a5d036a432013e6fcbd67f2c333d6d&oe=56797C56)
+
+
+
+
+
+Brief description:
+
+This extension point aims that each extension contributes with the results, as well as, intends to sets the preview for each result.
+
+Detailed Description:
+This extension point involves two main sections:
+
+Output - involves populating results, which are represented by a hierarchy (tree)
+Preview - corresponds to what will be displayed for each object when there is double-clicking
+
+Output
+
+In this section are associated the following methods:
+
+public void search(String text_Search, String text_SearchInCombo, String specificText_ComboSearchIn, String text_AdvancedCombo, ArrayList buttonsSelected_AdvancedCombo);
+public Collection getParents();
+public Collection getChildren(String parent);
+Assim que se carrega no botão de pesquisa (search), é invocada o método search, que fornece os respectivos dados preenchidos dos campos Search,search In e Search For.
