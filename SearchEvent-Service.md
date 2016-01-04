@@ -42,7 +42,7 @@ Devolve todos os parâmetros utilizados para fazer a procura:
 
 ```java
 
-    private SearchEvent event = Activator.getInstance().geSearchEvent();
+    private SearchEvent event = Activator.getInstance().getSearchEvent();
 
     String[] searchIn_combo_elements = event.getElements_SearchInCombo();
 
