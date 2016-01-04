@@ -37,7 +37,7 @@ To point out that in the extension point OutputPreview (see wiki), when the user
 ex: if in the method SpecialData is set the file of the item, when you double click  you can open the file:
 
 
-```java
+
     @Override
 	public void doubleClick(Item e) {
 		
