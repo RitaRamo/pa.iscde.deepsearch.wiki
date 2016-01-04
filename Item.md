@@ -20,3 +20,28 @@ ex: se no método SpecialData for definido o file do Item, quando se fizer doubl
 		editor_search.openFile((File) e.getSpecialData());
 		
 	}
+
+
+# Brief description:
+This interface is used to define the attributes of each item that will be shown in the result tree.
+
+# Detailed Description:
+
+This interface is used to define the attributes of each item that will be shown in the output, that is, in the result tree.
+
+It is very important to implement this interface to define the name of the respective item and the text that should appear when you select the item (text_Preview) and the word / phrase that appears highlighted (text_Highlighted) in this text.
+
+public void setItem (String item_name, text_Preview String, String text_Highlighted);
+
+To point out that in the extension point OutputPreview (see wiki), when the user makes double-clicking an item in the result tree (output), it is returned the corresponding item with the attributes that were defined by who implemented. It is returned the item, so that the person who implements it can decide what to do with the item.
+
+ex: if in the method SpecialData is set the file of the item, when you double click  you can open the file:
+
+
+```java
+    @Override
+	public void doubleClick(Item e) {
+		
+		editor_search.openFile((File) e.getSpecialData());
+		
+	}
