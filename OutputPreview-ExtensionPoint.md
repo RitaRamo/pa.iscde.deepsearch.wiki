@@ -60,3 +60,13 @@ public void search(String text_Search, String text_SearchInCombo, String specifi
 public Collection getParents();
 public Collection getChildren(String parent);
 Assim que se carrega no botão de pesquisa (search), é invocada o método search, que fornece os respectivos dados preenchidos dos campos Search,search In e Search For.
+
+
+#Preview
+In this section are associated the following method:
+   public void doubleClick(Item e)
+	
+This method allows to be defined what should be shown when double-clicking an item. (ex: open a class when double clicking in a class item)
+
+Attention: It is important to see the Item interface, since one when selects an item (not double-clicking), there is a preview of the search with highlighted text (that is why the attribute text_Preview and text_Highlighted are mandatory)
+
