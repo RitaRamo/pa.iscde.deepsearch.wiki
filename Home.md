@@ -5,7 +5,9 @@ Welcome to the pa.iscde.deepsearch wiki!
 - Read wiki [Item] (../wiki/Item) to know more about this interface
 - Read wiki [SearchEvent] (../wiki/SearchEvent-Service) to know more about this service
 
-Tradução em português:
+***
+
+Bem-Vindo à wiki de pa.iscde.deepsearch!
 - Ler wiki [DeepSearch Component] (../wiki/DeepSearch-Component) para saber mais sobre este componente
 - Ler wiki [OutputPreview] (../wiki/OutputPreview-ExtensionPoint) para saber mais sobre extension point
 - Ler wiki [Item] (../wiki/Item) para saber mais sobre esta interface
