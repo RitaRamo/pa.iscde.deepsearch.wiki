@@ -43,16 +43,16 @@ Atenção: Importante ver a interface Item, visto que quando é selecionado (e n
 
 
 Brief description:
-
+#
 This extension point aims that each extension contributes with the results, as well as, intends to sets the preview for each result.
 
-Detailed Description:
+#Detailed Description:
 This extension point involves two main sections:
 
 Output - involves populating results, which are represented by a hierarchy (tree)
 Preview - corresponds to what will be displayed for each object when there is double-clicking
 
-Output
+##Output
 
 In this section are associated the following methods:
 
