@@ -1,6 +1,6 @@
 # Descrição breve:
 
-Este serviço tem como funcionalidade principal fornecer aos utilizadores os parâmetros que são utilizados na procura bem os resultados que irão resultar do evento de procura. Pretende fornecer também a informação de que ocorreu o evento de procura, permitindo assim aos utilizadores fazerem procuras próprias bem como executar diversos outros tipos de acções. De notar que visto ser apenas um serviço e não um ponto de extensão não irá permitir a criação de novos parâmetros nas Combos existentes, pelo que não irá permitir procuras personalizadas além das possíveis pelos elementos existentes. Um exemplo de utilização poderá ser o seguinte: [Exemplo](../../wiki/SearchEvent-Service#Exemplo).
+Este serviço tem como funcionalidade principal fornecer aos utilizadores os parâmetros que são utilizados na procura bem os resultados que irão resultar do evento de procura. Pretende fornecer também a informação de que ocorreu o evento de procura, permitindo assim aos utilizadores fazerem procuras próprias bem como executar diversos outros tipos de acções. De notar que visto ser apenas um serviço e não um ponto de extensão não irá permitir a criação de novos parâmetros nas Combos existentes, pelo que não irá permitir procuras personalizadas além das possíveis pelos elementos existentes. Um exemplo de utilização poderá ser o seguinte: [Exemplo](../wiki/SearchEvent-Service#exemplo).
 
 # Descrição detalhada:
 
