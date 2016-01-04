@@ -1,12 +1,12 @@
 # Descrição breve:
 
-Este serviço tem como funcionalidade principal fornecer aos utilizadores os parâmetros que são utilizados na procura bem os resultados que irão resultar do evento de procura. Pretende fornecer também a informação de que ocorreu o evento de procura, permitindo assim aos utilizadores fazerem procuras próprias bem como executar diversos outros tipos de acções. De notar que visto ser apenas um serviço e não um ponto de extensão não irá permitir a criação de novos parâmetros nas Combos existentes, pelo que não irá permitir procuras personalizadas além das possíveis pelos elementos existentes.
+Este serviço tem como funcionalidade principal fornecer aos utilizadores os parâmetros que são utilizados na procura bem os resultados que irão resultar do evento de procura. Pretende fornecer também a informação de que ocorreu o evento de procura, permitindo assim aos utilizadores fazerem procuras próprias bem como executar diversos outros tipos de acções. De notar que visto ser apenas um serviço e não um ponto de extensão não irá permitir a criação de novos parâmetros nas Combos existentes, pelo que não irá permitir procuras personalizadas além das possíveis pelos elementos existentes. Um exemplo de utilização poderá ser o seguinte: [Exemplo](../../wiki/SearchEvent-Service#Exemplo).
 
 # Descrição detalhada:
 
 Este serviço envolve duas secções fundamentais:
-- SearchEvent - corresponde ao fornecimento das informações requeridas pelos utilizadores
-- SearchEventListener - corresponde ao evento de procura quando é feito um click no botão "Search"
+- [SearchEvent] (../../wiki/SearchEvent-Service#SearchEvent) - corresponde ao fornecimento das informações requeridas pelos utilizadores
+- [SearchEventListener] (../../wiki/SearchEvent-Service#SearchEventListener) - corresponde ao evento de procura quando é feito um click no botão "Search"
 
 # SearchEvent
 
@@ -25,7 +25,7 @@ Nesta secção estão associados os seguintes métodos e pertence à interface I
 
 Exemplifica-se a seguir uma pesquisa em que toda a personalização excepto a informação que se pretende procurar é possível de ser extraída pelos métodos fornecidos
 
-![](https://scontent-ams2-1.xx.fbcdn.net/hphotos-xft1/v/l/t34.0-12/10660533_10205538427124104_1813748267_n.jpg?oh=330f9da03ca448335378ce00dc165e34&oe=56770BEE)
+(img)
 
 # SearchEventListener
 
@@ -37,3 +37,23 @@ Devolve todos os parâmetros utilizados para fazer a procura:
 - String searchIn_element: Elemento da Combo SearchIn no qual se pretende procurar (eg. Dentro de uma Classe)
 - String searchFor_element: Elemento da Combo SearchFor que a restringe pelo que se quer procurar (eg. Procurar por Métodos)
 - ArrayList<String> search_atribute: Lista de Botões com restrições (essencialmente são modificadores) para procura
+
+# Exemplo
+
+```java
+
+    private SearchEvent event = Activator.getInstance().geSearchEvent();
+
+    String[] searchIn_combo_elements = event.getElements_SearchInCombo();
+
+    event.addListener(new SearchEventListener() {
+
+        @Override
+        public void widgetSelected(String text_Search, String text_SearchInCombo, String specificText_SearchInCombo,
+			String text_SearchForCombo, ArrayList<String> buttonsSelected_SearchForCombo) {
+            //Do Something
+        }
+
+    });
+
+    Map<String, LinkedList<Item>> results_map = event.getResults();
