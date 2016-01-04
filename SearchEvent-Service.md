@@ -5,8 +5,8 @@ Este serviço tem como funcionalidade principal fornecer aos utilizadores os par
 # Descrição detalhada:
 
 Este serviço envolve duas secções fundamentais:
-- [SearchEvent] (../../wiki/SearchEvent-Service#SearchEvent) - corresponde ao fornecimento das informações requeridas pelos utilizadores
-- [SearchEventListener] (../../wiki/SearchEvent-Service#SearchEventListener) - corresponde ao evento de procura quando é feito um click no botão "Search"
+- [SearchEvent] (../wiki/SearchEvent-Service#searchevent) - corresponde ao fornecimento das informações requeridas pelos utilizadores
+- [SearchEventListener] (../wiki/SearchEvent-Service#searcheventlistener) - corresponde ao evento de procura quando é feito um click no botão "Search"
 
 # SearchEvent
 
