@@ -42,8 +42,8 @@ Atenção: Importante ver a interface Item, visto que quando é selecionado (e n
 
 
 
-Brief description:
-#
+#Brief description:
+
 This extension point aims that each extension contributes with the results, as well as, intends to sets the preview for each result.
 
 #Detailed Description:
