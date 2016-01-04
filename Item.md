@@ -13,7 +13,6 @@ De salientar que no ponto de extensão OutputPreview (ver wiki), quando o client
 
 ex: se no método SpecialData for definido o file do Item, quando se fizer double-click, pode-se abrir o file:
 
-```java
     @Override
 	public void doubleClick(Item e) {
 		
@@ -21,7 +20,7 @@ ex: se no método SpecialData for definido o file do Item, quando se fizer doubl
 		
 	}
 
-´´´
+
 # Brief description:
 This interface is used to define the attributes of each item that will be shown in the result tree.
 
